@@ -1,0 +1,2 @@
+chart_account_type,chart_account_id,name,account_type,payment_type,use_third_party,demands_cost_center,account_number,contains_banking_information,bank_name,cta_number,cta_type,check_number
+account_chart_account,91123795,QA<random_name>,NIIF,debito,False,False,,False,,,,

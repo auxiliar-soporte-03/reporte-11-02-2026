@@ -1,0 +1,2 @@
+population,medical_contract,plan_contract,service_type,user_name
+<last_population>,<last_medical_contract>,<last_plan_contract>,CONSULTA,<last_user_name>

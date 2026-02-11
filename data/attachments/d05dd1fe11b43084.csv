@@ -1,0 +1,2 @@
+code,description,type,sub_specialty
+<monetary_value>,cie10_<unique_random_register>,Oral,<last_billing_subspecialty>
